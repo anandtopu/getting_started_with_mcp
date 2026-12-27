@@ -1,8 +1,10 @@
-# Getting started with MCP
+# Model Context Protocol (MCP) Course: Getting Started in Python and TypeScript
+
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Model Context Protocol (MCP) gives applications a common way to discover and use tools, data and reusable prompts. This hands-on course is for people who know basic Python and want to build the connections themselves.
 
-**Delivery status: Phase 8 delivered.** All 22 modules, four bonus modules, five capstones and six printable cheatsheets are available. Python and TypeScript tracks use pinned official SDKs; native SDK examples cover Go, C#, Rust and Java. See [the learning path](LEARNING_PATH.md), [feature map](docs/FEATURE_MAP.md), and [verification notes](docs/VERIFICATION_NOTES.md).
+All 22 modules, four bonus modules, five capstones and six printable cheatsheets are available. Python and TypeScript tracks use pinned official SDKs; native SDK examples cover Go, C#, Rust and Java. See [the learning path](LEARNING_PATH.md), [feature map](docs/FEATURE_MAP.md), and [verification notes](docs/VERIFICATION_NOTES.md).
 
 ## Start Tier 1
 
@@ -256,3 +258,11 @@ Dependency installation needs network once. Default checks then use local fixtur
 ## Post-build review
 
 The [original-prompt review](docs/reviews/2026-10-30-review-summary.md) records security fixes, native examples and verification. B1 now includes a [native OAuth gateway deployment and complete Chat Pro backend](docs/TYPESCRIPT_APPLICATIONS.md). Run `npm run chat:typescript` for the web host; the [acceptance record](docs/TYPESCRIPT_APPLICATIONS_VERIFICATION.md) tracks local tests and deployment CI. The [packaging follow-up](docs/PACKAGING_ADVISORY_VERIFICATION.md) removes the vulnerable MCPB/Zod build dependency and validates both bundles with the pinned official schema. The [dependency audit follow-up](docs/DEPENDENCY_AUDIT_VERIFICATION.md) resolves the remaining moderate findings; the current npm audit reports zero vulnerabilities.
+
+## Related projects
+
+- [Agent2Agent (A2A) course](https://github.com/anandtopu/getting_started_with_Agent2AgentProtocol): connect independent agents
+- [LangGraph course](https://github.com/anandtopu/getting_started_with_langgraph): stateful agent workflows with 486 graded tasks
+- [Strands Agents course](https://github.com/anandtopu/getting_started_with_aws_strands): build agents and deploy them on AWS
+- [MockAgents](https://github.com/mockagents/mockagents): mock LLM, MCP and A2A services to test agents offline
+- [Forward Deployed Engineer Roadmap](https://github.com/anandtopu/guide-to-be-a-forward-deployed-engineer): 128 lessons and interview prep
